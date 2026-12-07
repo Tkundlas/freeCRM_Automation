@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="FreeCRM PoC Suite">
+  <listeners>
+    <listener class-name="com.wipro.poc.listeners.TestListener"/>
+  </listeners>
+  <test name="FreeCRM Read-Only Smoke Tests">
+    <classes>
+      <class name="com.wipro.poc.tests.HomePageTest"/>
+      <class name="com.wipro.poc.tests.NavigationTest"/>
+      <class name="com.wipro.poc.tests.PricingTest"/>
+      <class name="com.wipro.poc.tests.LoginPageTest"/>
+      <class name="com.wipro.poc.tests.RegisterPageTest"/>
+    </classes>
+  </test>
+</suite>

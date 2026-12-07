@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-07T00:57:59 IST" name="FreeCRM PoC Suite" finished-at="2026-12-07T00:58:37 IST" duration-ms="38151">
+    <groups>
+    </groups>
+    <test started-at="2026-12-07T00:57:59 IST" name="FreeCRM Read-Only Smoke Tests" finished-at="2026-12-07T00:58:37 IST" duration-ms="38151">
+      <class name="com.wipro.poc.tests.NavigationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:05 IST" name="setUp" finished-at="2026-12-07T00:58:06 IST" duration-ms="1083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyMainNavigation(java.lang.String,java.lang.String)[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:06 IST" name="verifyMainNavigation" description="TC02 - Main navigation opens the correct page" data-provider="navItems" finished-at="2026-12-07T00:58:07 IST" duration-ms="1207" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Features]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/features]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:07 IST" name="tearDown" finished-at="2026-12-07T00:58:08 IST" duration-ms="941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:08 IST" name="setUp" finished-at="2026-12-07T00:58:09 IST" duration-ms="932" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyMainNavigation(java.lang.String,java.lang.String)[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:09 IST" name="verifyMainNavigation" description="TC02 - Main navigation opens the correct page" data-provider="navItems" finished-at="2026-12-07T00:58:10 IST" duration-ms="1127" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Pricing]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/pricing]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:10 IST" name="tearDown" finished-at="2026-12-07T00:58:11 IST" duration-ms="1250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:11 IST" name="setUp" finished-at="2026-12-07T00:58:12 IST" duration-ms="890" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyMainNavigation(java.lang.String,java.lang.String)[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:12 IST" name="verifyMainNavigation" description="TC02 - Main navigation opens the correct page" data-provider="navItems" finished-at="2026-12-07T00:58:14 IST" duration-ms="1289" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Integrations]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/integrations]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:14 IST" name="tearDown" finished-at="2026-12-07T00:58:14 IST" duration-ms="730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:14 IST" name="setUp" finished-at="2026-12-07T00:58:15 IST" duration-ms="940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyMainNavigation(java.lang.String,java.lang.String)[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:15 IST" name="verifyMainNavigation" description="TC02 - Main navigation opens the correct page" data-provider="navItems" finished-at="2026-12-07T00:58:17 IST" duration-ms="1423" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Industries]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[/industries]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMainNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.NavigationTest@5dda768f]" started-at="2026-12-07T00:58:17 IST" name="tearDown" finished-at="2026-12-07T00:58:17 IST" duration-ms="573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.wipro.poc.tests.NavigationTest -->
+      <class name="com.wipro.poc.tests.RegisterPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.RegisterPageTest@2aceadd4]" started-at="2026-12-07T00:58:29 IST" name="setUp" finished-at="2026-12-07T00:58:30 IST" duration-ms="854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyRegisterPageElements()[pri:0, instance:com.wipro.poc.tests.RegisterPageTest@2aceadd4]" started-at="2026-12-07T00:58:30 IST" name="verifyRegisterPageElements" description="TC05 - &#039;Get FreeCRM&#039; opens the sign-up form (form is NOT submitted)" finished-at="2026-12-07T00:58:37 IST" duration-ms="7491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegisterPageElements -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.RegisterPageTest@2aceadd4]" started-at="2026-12-07T00:58:37 IST" name="tearDown" finished-at="2026-12-07T00:58:37 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.wipro.poc.tests.RegisterPageTest -->
+      <class name="com.wipro.poc.tests.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.HomePageTest@217ed35e]" started-at="2026-12-07T00:57:59 IST" name="setUp" finished-at="2026-12-07T00:58:02 IST" duration-ms="2431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHomePageLoads()[pri:0, instance:com.wipro.poc.tests.HomePageTest@217ed35e]" started-at="2026-12-07T00:58:02 IST" name="verifyHomePageLoads" description="TC01 - Home page loads with correct title, hero text and call-to-action buttons" finished-at="2026-12-07T00:58:04 IST" duration-ms="2528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLoads -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.HomePageTest@217ed35e]" started-at="2026-12-07T00:58:04 IST" name="tearDown" finished-at="2026-12-07T00:58:05 IST" duration-ms="454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.wipro.poc.tests.HomePageTest -->
+      <class name="com.wipro.poc.tests.LoginPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.LoginPageTest@24269709]" started-at="2026-12-07T00:58:23 IST" name="setUp" finished-at="2026-12-07T00:58:24 IST" duration-ms="958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyLoginPageElements()[pri:0, instance:com.wipro.poc.tests.LoginPageTest@24269709]" started-at="2026-12-07T00:58:24 IST" name="verifyLoginPageElements" description="TC04 - &#039;Log in&#039; opens the login page with email, password and submit (no login attempted)" finished-at="2026-12-07T00:58:28 IST" duration-ms="4256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPageElements -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.LoginPageTest@24269709]" started-at="2026-12-07T00:58:28 IST" name="tearDown" finished-at="2026-12-07T00:58:29 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.wipro.poc.tests.LoginPageTest -->
+      <class name="com.wipro.poc.tests.PricingTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.wipro.poc.tests.PricingTest@7a8c8dcf]" started-at="2026-12-07T00:58:17 IST" name="setUp" finished-at="2026-12-07T00:58:18 IST" duration-ms="940" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPricingPlans()[pri:0, instance:com.wipro.poc.tests.PricingTest@7a8c8dcf]" started-at="2026-12-07T00:58:18 IST" name="verifyPricingPlans" description="TC03 - Pricing page lists Free, Pro and Enterprise plans with prices" finished-at="2026-12-07T00:58:21 IST" duration-ms="2849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPricingPlans -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.wipro.poc.tests.PricingTest@7a8c8dcf]" started-at="2026-12-07T00:58:21 IST" name="tearDown" finished-at="2026-12-07T00:58:23 IST" duration-ms="1836" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.wipro.poc.tests.PricingTest -->
+    </test> <!-- FreeCRM Read-Only Smoke Tests -->
+  </suite> <!-- FreeCRM PoC Suite -->
+</testng-results>
